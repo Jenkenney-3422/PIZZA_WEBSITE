@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>Client side -example</title>
+        <script>
+            let y ={
+                name: "devashish",
+                age: 21,
+                greet: function(){
+                    return "hi"+ this.name;
+                }
+            }
+            function showmessage() {
+                alert('hello this from client side scripting');
+            }
+            function greet1(name){
+                confirm('is your name:'+ this.name);
+            }
+        </script>
+        <link rel="stylesheet" href="style.css">
+        <!--<style>
+            p{
+                color : green;
+                font-size : 34px;
+                font-family : 'Courier New' , monospace;
+            }
+        </style>-->
+    </head>
+    <body>
+       
+        <p>
+            this is styled by internal css bravo !!.
+        </p>
+      
+        <ol>
+            <li>
+             <p style ="font-size: 27px; color:blueviolet;font-family: Arial ,'sans-serif' ;">this is styled by inline css Ayy yoo</p>
+            </li>
+        </ol>
+        <ol>
+            <li>primary</li>
+            <li>secondary</li>
+            <lii>tertiary</li>
+        </ol>
+        <ul>
+            <li>apple</li>
+            <li>banana</li>
+            <li>chikuu</li>
+        </ul>
+        <dl>
+            <dt>HTML</dt>
+            <dd>Hypeertext markup language</dd>
+            <dt>CSS</dt>
+            <dd>Cascading style sheet</dd>
+        </dl>
+        <button onclick="greet1()">click me</button>
+        <form action="https://httpbin.org/get" method ="get">
+            <fieldset>
+                <legend>general information</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="Name" name ="name"><br><br>
+
+                <label for ="gender">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male">male
+                <input type="radio" id="female" name="gender" value="female">female<br><br>
+
+                <label for="fruits">Fruits:</label>
+                <input type="text" name ="fruits" id="fruits" list="fruit-List">
+                <datalist id="fruit-List">
+                    <option value="apple"></option>
+                    <option value="banana"></option>
+                    <option value="chikuu"></option>
+                    <option value="grapes"></option>
+                </datalist>
+            <br><br>
+            </fieldset>
+        </form>
+    </body>
+</html>

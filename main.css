@@ -1,0 +1,32 @@
+html {
+    font-size: 22x;
+}
+body {
+    background-color:grey;
+    color : whitesmoke;
+    background-image: url(https://images8.alphacoders.com/705/thumb-1920-705609.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 2px solid black;
+    box-shadow : 2px 2px 5px grey;
+
+}
+a{
+    color:antiquewhite;
+}
+a:visited {
+    color:aquamarine;
+}
+a:hover ,a:active {
+    color :brown;
+
+}
+table,tr,th,td,caption {
+    border: 1px solid #eee;
+    font-family:'courier New', courier, monospace;
+    border-collapse: collapse;
+    padding: 0.5rem;
+    border: 2px solid black;
+    box-shadow : 2px 2px 5px grey;
+}

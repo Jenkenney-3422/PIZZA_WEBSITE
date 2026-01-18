@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="Auther" content="Devashish Namdeo">
+        <meta name="Description" content="This is the project of HTML on LTS(little taco shop website):">
+        <link rel="stylesheet" href="projcss.css" type="text/css">
+        <link rel="icon" href="htmllog5.png" type="image/x-icon"></link>
+        <title>Hello this is my project on tacos!</title>
+    </head>
+    <body>
+        <header>
+            <h1>Contact Us</h1>
+            <nav>
+                <ul>
+                    <li><a href="projindex.html">HOME</a></li>
+                    <!-- <li><a href="projindex.html/#About_LTS">About-LTS</a></li>
+                    <li><a href="projindex.html/#Our_menu">Our-Menu</a></li> -->
+                    <li><a href="projindex.html#Our_menu">Our-menu</a></li>
+                    <li><a href="projindex.html#About_LTS">About-LTS</a></li>
+                    <!--<li><a href="ltshours.html">Store-hours</a></li>-->
+                    <li><a href="ltshours.html#lts_hours">Lts-hours</a></li>
+                    <li><a href="#our-contact">Contact_us_here</a></li>
+                </ul>   
+            </nav>
+
+
+            <figure>
+                <img src="image/avacadotacos.jpeg.jpeg" alt="tacos in plate" height="741" width="597" loading="lazy">
+                <figcaption>Little Tocos Shop <em>Tacos</em>.</figcaption>
+            </figure>
+            <hr>
+            
+        </header>
+        <main>
+            <h2>Our Contact Form</h2>
+            <article id="Contact_us_here">
+                <form action="https://httpbin.org/get" method="get">
+                    <fieldset>
+                    <legend>personal info</legend>
+                    <p>
+                    <label for="firstName">firstName:</label>
+                    <input type="text" name="firstName" id="firstName" placeholder="denny" autocomplete="on" required autofocus>
+                    </p>
+                    <p>
+                    <label for="lastName">lastName:</label>
+                    <input type="text" name="lastName" id="lastName" placeholder="doe" autocomplete="on" required >          
+                    </p>
+                    <p>
+                        <label for="your Gamil">your G-mail</label>
+                        <input type="gmail" name="gmail" id="gmail" placeholder="devashish@1234gmail.com" autocomplete="on" required >
+                    </p>
+                    </fieldset>
+                    <br>
+                    <fieldset>
+                    <legend>Message area or feedback/quiry</legend>
+                    <label for="for message">message type:</label>
+                    <br>
+                    <textarea name="message" id="message" cols="30" rows="15" placeholder="type your message gentle-men" ></textarea>
+                    </fieldset>
+                    <button type="submit" >submit</button>
+                    <button type="submit" formaction="https://httpbin.org/post" formmethod="post">post</button>
+                    <button type="reset">reset</button>
+                </form>    
+            </article>
+            <p><abbr title="click here to get top of the website"><a href="#">BackToTOp</a></abbr></p>
+        </main>
+        <footer>
+            <h3>OUr Loacation and contact number</h3>
+            <article id="Our-contact">
+            
+                <P>
+                    <em>555 Taco temptation lane. kansas city.MO 555-555-5555</em>
+                    <form action="https://httpbin.org/get">
+                        <legend>Our personal contact NUmber</legend>
+                       <!--<fieldset>
+                            <label for="telephone">telephone:</label>
+                            <input type="number" name="tel" id="tel" placeholder="+916265652928" >
+                        </fieldset>
+                    <fieldset>
+
+                    </fieldset>-->
+                  <li><abbr title="our number for contacting">number:<a href="Tel +6265615548">6265615548</a></abbr></li>
+
+                    </form>
+    
+    
+                </P>
+                <p>
+                    <hr>
+                    Copyright &copy; The Little Taco Shop
+                </p>
+            </article>
+        </footer>
+    </body>
+</html>
