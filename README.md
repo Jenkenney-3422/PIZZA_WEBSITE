@@ -1,7 +1,7 @@
 # PIZZA_WEBSITE
 website for pizza
 ed
-![SQLite](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Fastapi](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 # Hi, I'm Devashish 👋
 
 **Software Engineer focused on Applied Machine Learning, Backend/Full-Stack Systems & Data Engineering**
